@@ -1,0 +1,10 @@
+{
+  "name": "pbi-bot",
+  "version": "4.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "openai": "latest",
+    "dotenv": "latest",
+    "express": "latest"
+  }
+}
